@@ -143,6 +143,17 @@ const faqJsonLd = {
     <ComparisonTable />
   </section>
 
+  <!-- 掲載希望の事業者さま向けCTA -->
+  <section class="wrap" style="margin:0 auto 8px">
+    <div class="partner-cta">
+      <div>
+        <p class="partner-cta__ttl">この比較表に掲載しませんか？</p>
+        <p class="muted partner-cta__sub">空き家の管理・活用・売却の事業者さま向け。創刊メンバーは各分野 先着3社・2027年3月末まで無料で掲載いただけます。</p>
+      </div>
+      <a class="btn" href="/akiya/advertise/">掲載のご案内を見る →</a>
+    </div>
+  </section>
+
   <!-- よくある質問（FAQ構造化データつき） -->
   <section id="faq" class="section wrap">
     <p class="eyebrow">FAQ</p>
@@ -181,6 +192,15 @@ const faqJsonLd = {
 </BaseLayout>
 
 <style>
+  .partner-cta {
+    background: var(--paper-deep); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 24px; display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 16px;
+  }
+  .partner-cta > div { flex: 1 1 300px; }
+  .partner-cta__ttl { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink); margin: 0 0 4px; font-weight: 700; }
+  .partner-cta__sub { margin: 0; font-size: 0.9rem; }
+  .partner-cta .btn { flex: none; }
   .hero {
     position: relative;
     padding: 96px 0 88px;
